@@ -45,6 +45,9 @@ Separate blocks with a comma. Videos appear in the order they're listed. To remo
 
 ## Other common edits
 - **Phone numbers and WhatsApp:** search `index.html` for `7907041628`. The demo form's WhatsApp number is `WHATSAPP_NUMBER` at the top of `js/main.js`.
+- **Email:** search `index.html` for `yourstutor.hr@gmail.com`.
+- **Class, home and campus photos:** free stock photos from Pexels, stored in `images/photos/` (960×640 WebP). To use your own, save them with the same file names.
+- **Recognitions:** the KSUM logo is `images/logos/kerala-startup-mission.svg`. DPIIT is shown as a text badge because the official Startup India logo needs government permission.
 - **Student photos:** replace the file in `images/students/` with the same name, using a square image.
 - **"Why parents choose us" images:** custom illustrations made for this site, stored in `images/why/` (1200×675). The progress report and group chat show example data only. To replace one, use a landscape image with the same file name.
 - **Text:** edit `index.html` directly. Each section is marked with a comment like `<!-- ============ RESULTS -->`.
